@@ -1,0 +1,25 @@
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+*.pyo
+.env
+venv/
+env/
+.venv/
+*.egg-info/
+dist/
+build/
+.DS_Store
+Thumbs.db
+*.log
+.pytest_cache/
+
+# Course reference notebooks (not included in repo)
+notebooks_featureengineering/
+notebooks_clasificacion/
+
+# Claude Code internal files
+.claude/
+
+# Stray files
+nul
